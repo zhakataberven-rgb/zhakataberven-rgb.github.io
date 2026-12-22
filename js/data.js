@@ -69,8 +69,8 @@ window.PROFILE = {
     { date: "Dec 2026 – Present", place: "Harare, Zimbabwe", title: "Part-time Data Analyst", org: "Brinancy Cleaning Services",
       text: "Project Scheduling and Resource Allocation, Dashboard construction and Reporting, Costs Analysis." },
     { date: "Jul 2025 – Sept 2026", place: "Harare, Zimbabwe", title: "Data Analyst Intern", org: "Morecast Financial Services",
-      text: ["Data Cleaning and Analysis in Excel and Python,
-            "Financial & Statistical Analysis: Cost-Benefit Analysis (CBA), Cost Estimation, Variance Analysis, Sensitivity Analysis, Regression Modeling."] },
+      text: "Data Cleaning and Analysis in Excel and Python,
+            "Financial & Statistical Analysis: Cost-Benefit Analysis (CBA), Cost Estimation, Variance Analysis, Sensitivity Analysis, Regression Modeling." },
     { date: "Feb 2023 – Sept 2023", place: "Bindura, Zimbabwe", title: "A-Level Tutor", org: "The Salvation Army Bradley High School",
       text: "Assisted A-Level candidates in Statistics and Economics studies." }
   ],
