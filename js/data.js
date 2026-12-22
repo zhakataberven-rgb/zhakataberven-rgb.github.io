@@ -48,7 +48,7 @@ window.PROFILE = {
   /* ---- About ---- */
   about: [
     "I am a final-year student in Operations Research and Statistics at the **National University of Science and Technology (NUST)**. I enjoy problems where mathematics meets decisions: routing, scheduling, allocation, forecasting and risk.",
-    "My final-year project focuses on **Hidden Markov Models for Longitudinal Dietary Patterns**, using advanced statistical methods to analyze how dietary habits change over time. Outside class I build small tools in Python and R, and I am looking for **MSc / PhD / graduate opportunities** in Data Science, Biostatistics, Machine Learning, or Quantitative Finance, "
+    "My final-year project focuses on **Hidden Markov Models for Longitudinal Dietary Patterns**, using advanced statistical methods to analyze how dietary habits change over time. Outside class I build small tools in Python and R, and I am looking for **MSc / PhD / graduate opportunities** in Data Science, Biostatistics, Machine Learning, or Quantitative Finance."
   ],
   aboutCards: [
     { title: "Currently",  text: "Final-year project on HMMs and honours coursework." },
@@ -69,7 +69,7 @@ window.PROFILE = {
     { date: "Dec 2026 – Present", place: "Harare, Zimbabwe", title: "Part-time Data Analyst", org: "Brinancy Cleaning Services",
       text: "Project Scheduling and Resource Allocation, Dashboard construction and Reporting, Costs Analysis." },
     { date: "Jul 2025 – Sept 2026", place: "Harare, Zimbabwe", title: "Data Analyst Intern", org: "Morecast Financial Services",
-      text: "Data Cleaning and Analysis in Excel and Python, Financial & Statistical Analysis: Cost-Benefit Analysis (CBA), Cost Estimation, Variance Analysis, Sensitivity Analysis, Regression Modeling." },
+      text: "Data Cleaning and Analysis in Excel and Python, Financial & Statistical Analysis: Cost-Benefit Analysis (CBA), Cost Estimation, Variance Analysis, Sensitivity Analysis and Regression Modeling." },
     { date: "Feb 2023 – Sept 2023", place: "Bindura, Zimbabwe", title: "A-Level Tutor", org: "The Salvation Army Bradley High School",
       text: "Assisted A-Level candidates in Statistics and Economics studies." }
   ],
