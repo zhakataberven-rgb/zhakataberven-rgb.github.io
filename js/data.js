@@ -67,7 +67,7 @@ window.PROFILE = {
   ],
   experience: [
     { date: "Dec 2026 – Present", place: "Harare, Zimbabwe", title: "Part-time Data Analyst", org: "Brinancy Cleaning Services",
-      text: "Analysed data and built daily dashboards and reports, and presented findings to the management." },
+      text: "Data Analysis, dashboards construction and reports, and presenting findings to the management." },
     { date: "Jul 2025 – Sept 2026", place: "Harare, Zimbabwe", title: "Data Analyst Intern", org: "Morecast Financial Services",
       text: "Cleaned and analysed data in Excel and Python, built a weekly dashboard, and presented findings to the team." },
     { date: "Feb 2023 – Sept 2023", place: "Bindura, Zimbabwe", title: "A-Level Tutor", org: "The Salvation Army Bradley High School",
