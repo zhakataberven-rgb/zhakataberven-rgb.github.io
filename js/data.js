@@ -89,14 +89,10 @@ window.PROFILE = {
       desc: "Computes earliest/latest times, floats and the critical path of a project network and draws the network diagram.",
       category: "Optimisation", tags: ["Python", "NetworkX", "Scheduling"],
       links: { github: "https://github.com/zhakataberven-rgb/cpm-calculator" } },
-    { title: "Decision Analysis Toolkit",
-      desc: "Payoff tables, Hurwicz and minimax-regret criteria, EMV decision trees and value of information in one notebook.",
-      category: "Statistics", tags: ["Python", "Decision Theory"],
-      links: { github: "https://github.com/zhakataberven-rgb/decision-toolkit" } },
     { title: "Exploratory Analysis of a Public Dataset",
       desc: "A reproducible R Markdown report: cleaning, visualisation, modelling and plain-language conclusions.",
       category: "Data", tags: ["R", "ggplot2", "R Markdown"],
-      links: { github: "https://github.com/zhakataberven-rgb/eda-report" } }
+      links: { github: "https://github.com/zhakataberven-rgb/ r-eda" } }
   ],
 
   /* ---- Skills (level is 0 to 100; be honest, it builds trust) ---- */
