@@ -92,7 +92,7 @@ window.PROFILE = {
     { title: "Exploratory Analysis of a Public Dataset",
       desc: "A reproducible R Markdown report: cleaning, visualisation, modelling and plain-language conclusions.",
       category: "Data", tags: ["R", "ggplot2", "R Markdown"],
-      links: { github: "https://github.com/zhakataberven-rgb/ r-eda" } }
+      links: { github: "https://github.com/zhakataberven-rgb/r-eda" } }
   ],
 
   /* ---- Skills (level is 0 to 100; be honest, it builds trust) ---- */
