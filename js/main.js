@@ -201,7 +201,7 @@
   $('#contact').innerHTML = `<div class="wrap"><div class="card contact-card reveal">
       <div class="kicker" style="justify-content:center">Get in touch</div>
       <h2>Let's build something <span class="grad-text">great</span> together</h2>
-      <p>I am open to graduate study, research collaborations, internships and interesting problems. The fastest way to reach me is email.</p>
+      <p>I am open to Masters Study, Field Employment and Research collaborations. The fastest way to reach me is email.</p>
       <div class="cta">${P.email ? `<a class="btn primary" href="mailto:${esc(P.email)}">${svg('mail')} ${esc(P.email)}</a>` : ''}${P.cv ? `<a class="btn ghost" href="${esc(P.cv)}" target="_blank" rel="noopener">${svg('download')} Download CV</a>` : ''}</div>
       <div class="socials">${socialsHtml()}</div>
       ${P.location ? `<div class="loc">${svg('pin')} ${esc(P.location)}</div>` : ''}
