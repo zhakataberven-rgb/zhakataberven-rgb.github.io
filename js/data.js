@@ -47,12 +47,12 @@ window.PROFILE = {
 
   /* ---- About ---- */
   about: [
-    "I am a final-year student in Operations Research and Statistics at the **National University of Science and Technology (NUST)**. I enjoy problems where mathematics meets decisions: routing, scheduling, allocation, forecasting and risk.",
-    "My final-year project focuses on **Hidden Markov Models for Longitudinal Dietary Patterns**, using advanced statistical methods to analyze how dietary habits change over time. Outside class I build small tools in Python and R, and I am looking for **MSc opportunities** in Data Science, Biostatistics, Machine Learning, or Quantitative Finance."
+    "I am a final-year student in Operations Research and Statistics at the **National University of Science and Technology (NUST)**. I enjoy solving problems where mathematics meets decisions: routing, scheduling, allocation, forecasting and risk.",
+    "My final-year project focuses on **Hidden Markov Models for Longitudinal Dietary Patterns**, using advanced statistical methods to analyze how dietary habits change over time. Outside class I build small tools in Python and R, and I am looking for **MSc opportunities** in Data Science, Biostatistics, Machine Learning, or Financial Statistics."
   ],
   aboutCards: [
     { title: "Currently",  text: "Final-year project on HMMs and honours coursework." },
-    { title: "Interested in", text: "Optimisation, Bayesian methods, machine learning, decision science." },
+    { title: "Interested in", text: "Actuarial Science, Machine learning, Financial Statistics." },
     { title: "Looking for", text: "Scholarships, Research assistantships, Masters' Study." }
   ],
 
