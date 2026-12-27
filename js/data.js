@@ -39,7 +39,7 @@ window.PROFILE = {
 
   /* ---- Animated numbers ---- */
   stats: [
-    { value: 5,  suffix: "+", label: "Projects built" },
+    { value: 4,  suffix: "+", label: "Projects built" },
     { value: 3,  suffix: "",  label: "Programming tools" },
     { value: 1,  suffix: "",  label: "Research project" },
     { value: 100, suffix: "%", label: "Curiosity" }
@@ -97,8 +97,8 @@ window.PROFILE = {
 
   /* ---- Skills (level is 0 to 100; be honest, it builds trust) ---- */
   skills: [
-    { title: "Programming", items: [ { name: "Python", level: 70 }, { name: "R", level: 65 }, { name: "SQL", level: 40 } ] },
-    { title: "Methods", items: [ { name: "Linear programming", level: 80 }, { name: "Regression & GLMs", level: 70 }, { name: "Simulation", level: 55 } ] },
+    { title: "Programming", items: [ { name: "Python", level: 65 }, { name: "R", level: 70 }, { name: "SQL", level: 40 } ] },
+    { title: "Methods", items: [ { name: "Linear programming", level: 80 }, { name: "Regression & GLMs", level: 70 }, { name: "Simulation", level: 60 } ] },
     { title: "Tools", items: [ { name: "Git & GitHub", level: 60 }, { name: "LaTeX / Overleaf", level: 65 }, { name: "Excel / Power BI", level: 70 } ] }
   ],
 
