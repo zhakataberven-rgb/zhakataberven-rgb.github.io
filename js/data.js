@@ -28,7 +28,7 @@ window.PROFILE = {
   /* ---- Social links (leave "" to hide an icon) ---- */
   socials: {
     github:   "https://github.com/zhakataberven-rgb",
-    linkedin: "https://www.linkedin.com/in/zhakataberven",
+    linkedin: "https:// + www.linkedin.com/in/berven-zhakata-ba1a5b35a",
     scholar:  "https://scholar.google.com/citations",
     orcid:    "https://orcid.org/0009-0003-4749-1388"
   },
